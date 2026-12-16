@@ -131,7 +131,7 @@
     "lib/"
   ],
   "sdkVersions": {
-    "android": "3.40.4@aar",
+    "android": "3.40.5@aar",
     "ios": "3.43.0"
   }
 }
